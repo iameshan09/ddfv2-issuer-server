@@ -1,0 +1,19 @@
+version: '3.9'
+services:
+  app:
+    image: iameshan09/secureflow-server:latest
+    container_name: secureflow-server_instance
+    restart: unless-stopped
+    ports:
+      - '4005:4000'
+    environment:
+      - NODE_ENV=PROD
+      - CORE_REDIS_HOST=145.223.98.194
+      - CORE_REDIS_PORT=6379
+      - PORT=4000
+    volumes:
+      - /dockerized/containers/secureflow/server/.env:/app/.env:ro
+
+networks:
+  default:
+    driver: bridge

@@ -1,0 +1,6 @@
+enum HcsTxName {
+  CREATE_TOPIC = 'CONSENSUSCREATETOPIC',
+  SUBMIT_MESSAGE = 'CONSENSUSSUBMITMESSAGE',
+}
+
+export default HcsTxName;

@@ -1,0 +1,6 @@
+enum AuthExceptionType {
+  INVALID_SIGNIN_CREDENTIALS = 'INVALID_SIGNIN_CREDENTIALS',
+  ACCOUNT_NOT_ACTIVE = 'ACCOUNT_NOT_ACTIVE',
+}
+
+export default AuthExceptionType;

@@ -1,0 +1,261 @@
+{
+    "abi": [
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "organizationId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "address[]",
+                    "name": "walletAddresses",
+                    "type": "address[]"
+                }
+            ],
+            "name": "addWalletsToOrganization",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "stateMutability": "nonpayable",
+            "type": "constructor"
+        },
+        {
+            "inputs": [],
+            "name": "Ownable__NotOwner",
+            "type": "error"
+        },
+        {
+            "inputs": [],
+            "name": "Ownable__NotTransitiveOwner",
+            "type": "error"
+        },
+        {
+            "anonymous": false,
+            "inputs": [
+                {
+                    "indexed": true,
+                    "internalType": "bytes32",
+                    "name": "docId",
+                    "type": "bytes32"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "bytes32",
+                    "name": "organization",
+                    "type": "bytes32"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "address",
+                    "name": "signer",
+                    "type": "address"
+                }
+            ],
+            "name": "DocumentRegistered",
+            "type": "event"
+        },
+        {
+            "anonymous": false,
+            "inputs": [
+                {
+                    "indexed": true,
+                    "internalType": "bytes32",
+                    "name": "organization",
+                    "type": "bytes32"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "address",
+                    "name": "wallet",
+                    "type": "address"
+                }
+            ],
+            "name": "OrganizationRegistered",
+            "type": "event"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "organizationId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "address[]",
+                    "name": "walletAddresses",
+                    "type": "address[]"
+                }
+            ],
+            "name": "organizationRegistration",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "anonymous": false,
+            "inputs": [
+                {
+                    "indexed": true,
+                    "internalType": "address",
+                    "name": "previousOwner",
+                    "type": "address"
+                },
+                {
+                    "indexed": true,
+                    "internalType": "address",
+                    "name": "newOwner",
+                    "type": "address"
+                }
+            ],
+            "name": "OwnershipTransferred",
+            "type": "event"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "_orgId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "bytes32",
+                    "name": "_docId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "bytes32",
+                    "name": "_holderId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "string",
+                    "name": "_hash",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "_tokenURI",
+                    "type": "string"
+                }
+            ],
+            "name": "registerDocument",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "_orgId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "bytes32[]",
+                    "name": "_docIds",
+                    "type": "bytes32[]"
+                },
+                {
+                    "internalType": "bytes32[]",
+                    "name": "_holderIds",
+                    "type": "bytes32[]"
+                },
+                {
+                    "internalType": "string[]",
+                    "name": "_hashes",
+                    "type": "string[]"
+                },
+                {
+                    "internalType": "string[]",
+                    "name": "_tokenURIs",
+                    "type": "string[]"
+                }
+            ],
+            "name": "registerDocumentsBatch",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "_docId",
+                    "type": "bytes32"
+                },
+                {
+                    "internalType": "bytes32",
+                    "name": "_orgId",
+                    "type": "bytes32"
+                }
+            ],
+            "name": "getDocById",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "hash",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "tokenURI",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "organizationId",
+                    "type": "bytes32"
+                }
+            ],
+            "name": "getOrganizationWallets",
+            "outputs": [
+                {
+                    "internalType": "address[]",
+                    "name": "wallets",
+                    "type": "address[]"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "address",
+                    "name": "walletAddr",
+                    "type": "address"
+                }
+            ],
+            "name": "getWalletOrganization",
+            "outputs": [
+                {
+                    "internalType": "bytes32",
+                    "name": "orgId",
+                    "type": "bytes32"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        }
+    ],
+    "networks": {
+        "296": {
+            "address": "0x360fafd43bc6d834c78004877539d02c8a6a43bf",
+            "transactionHash": "0x8a81f91f99994d47171756eb8ef78728e6883127d884b80b67a7c5e1e5262b29"
+        },
+        "80002":{
+            "address": "0xe2daba275d2ffe83a5836347f450d180bc480be2",
+            "transactionHash": "0xfc0c0a4ce58c7f3f2c500bf2b95733bfa33c1930f731fa9e2d524b296df7d3ba"
+        }
+    }
+}
